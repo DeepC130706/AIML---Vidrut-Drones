@@ -1,0 +1,15 @@
+# Minimal requirements for phone detection testing
+# No training needed - just detection!
+
+# Core detection
+ultralytics>=8.0.0
+
+# Computer vision
+opencv-python>=4.8.0
+
+# Basic dependencies
+numpy>=1.24.0
+pillow>=10.0.0
+
+# Optional: for GPU support
+# torch>=2.0.0 --index-url https://download.pytorch.org/whl/cu118
